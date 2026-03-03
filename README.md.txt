@@ -15,3 +15,13 @@ python app.py
 GET /captcha
 POST /verify_captcha
 POST /turing
+
+## Features
+- Basic CAPTCHA generation and verification
+- Mini Turing Test evaluator
+- Flask-based API system
+
+## Technologies Used
+- Python
+- Flask
+- Git & GitHub
